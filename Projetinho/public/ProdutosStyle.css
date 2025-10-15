@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+/* CSS DO BODY */
+body {
+  background-color: #f8dc6db0 !important;
+  margin: 0;
+  padding-top: 0px; /* Espaço para o menu fixo */
+}
+
+/* CSS do NAV */
+* {
+  font-size: 20px;
+  font-family: 'Zalando Sans Expanded';
+}
+
+
+.topo {
+  display: flex;
+  background-color: #f77423;
+  padding: 10px 0px;
+  /* ultima alteração */
+  position: fixed;
+  width: 100%;
+  z-index: 1050;
+}
+
+
+.logo {
+  flex: 1;
+  margin-left: 20px;
+}
+
+
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+
+.menu li {
+  position: relative;
+}
+
+
+.menu a {
+  display: block;
+  padding: 12px 18px;
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+
+.menu a:hover {
+  color: #CC0000;
+}
+
+
+/* DROPDOWN */
+.dropdown-menu {
+  display: none;
+  /* Garante que o dropdown esteja completamente escondido por padrão */
+  position: absolute;
+  top: 100%;
+  /* Aparece logo abaixo */
+  left: 0;
+  background-color: #f77423 !important;
+  /* Mesma cor do topo */
+  min-width: 160px;
+  z-index: 10;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  /* Inicialmente invisível para transição suave */
+  transform: translateY(-10px);
+  /* Leve deslocamento para cima para efeito de descida */
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  /* Transição suave */
+}
+
+
+.dropdown-menu li {
+  display: block;
+  /* Itens do dropdown em uma coluna */
+}
+
+
+.dropdown-menu li a {
+  padding: 10px 15px;
+  color: white;
+  text-transform: uppercase;
+  font-weight: 500;
+  display: block;
+  /* Garante que os links ocupem a largura total */
+}
+
+
+.dropdown-menu li a:hover {
+  color: #CC0000;
+}
+
+
+/* Exibe o dropdown apenas quando passar o mouse em 'Produtos' */
+.dropdown:hover .dropdown-menu {
+  display: block;
+  /* Exibe como bloco para layout vertical */
+  opacity: 1;
+  /* Torna visível */
+  transform: translateY(0);
+  /* Move para a posição final */
+}
+
+
+/* CSS CARRINHO */
+.carrinho {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px;
+}
+
+
+.carrinho i {
+  color: #ffffff;
+  margin-right: 20px;
+}
+
+
+.carrinho i:hover {
+  color: #CC0000;
+}
+
+
+
+
+
+/* CSS do FOOTER */
+.mm-footer {
+    background-color: #f77423 !important; /* Cor principal da barra de navegação */
+    font-family: 'Zalando Sans Expanded';
+    /* O texto 'text-white' do Bootstrap já está definindo a cor da fonte, mas forçamos para segurança */
+    color: white; 
+}
+
+/* Títulos das colunas (M.M Doces & Salgados, Produtos, etc.) */
+.mm-footer .text-warning {
+    color: #CC0000 !important; /* Seu vermelho de destaque */
+    font-weight: 700 !important;
+}
+
+/* Links (Início, Bolos, Contato) */
+.mm-footer a {
+    color: #f8dc6db0 !important; /* Cor de fundo do body para um contraste suave */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+/* Hover dos links */
+.mm-footer a:hover {
+    color: white !important; /* Destaque ao passar o mouse */
+}
+
+/* Ícones de Redes Sociais */
+.mm-footer .list-inline-item a {
+    color: white !important; /* Cor branca para os ícones */
+    transition: color 0.3s;
+}
+
+/* Hover dos Ícones */
+.mm-footer .list-inline-item a:hover {
+    color: #CC0000 !important; /* Seu vermelho de destaque no hover */
+}

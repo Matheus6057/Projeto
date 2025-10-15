@@ -1,0 +1,472 @@
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+
+/* Estilos Gerais */
+body {
+  background-color: #f8dc6db0 !important;
+  margin: 0;
+  padding-top: 0px;
+  font-family: 'Zalando Sans Expanded', sans-serif;
+}
+
+
+* {
+  font-size: 20px;
+}
+
+
+/* CSS do NAV */
+* {
+  font-size: 20px;
+  font-family: 'Zalando Sans Expanded';
+}
+
+
+.topo {
+  display: flex;
+  background-color: #f77423;
+  padding: 10px 0;
+  position: fixed;
+  width: 100%;
+  z-index: 1050;
+}
+
+
+.logo {
+  flex: 1;
+  margin-left: 20px;
+}
+
+
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+
+.menu li {
+  position: relative;
+}
+
+
+.menu a {
+  display: block;
+  padding: 12px 18px;
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+
+.menu a:hover {
+  color: #CC0000;
+}
+
+
+/* Dropdown */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #f77423;
+  min-width: 160px;
+  z-index: 10;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+
+.dropdown-menu li {
+  display: block;
+  background-color: #f77423;
+}
+
+
+.dropdown-menu li a {
+  padding: 10px 15px;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-weight: 500;
+  display: block;
+}
+
+
+.dropdown-menu li a:hover {
+  color: #CC0000;
+}
+
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* Carrinho */
+.carrinho {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 15px;
+}
+
+
+.carrinho i {
+  color: #ffffff;
+  margin-right: 20px;
+  font-size: 24px;
+  transition: color 0.3s;
+}
+
+
+.carrinho i:hover {
+  color: #CC0000;
+}
+
+
+/* Carrossel */
+.carousel-indicators [data-bs-target] {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #f77423;
+  border: 2px solid #000000;
+  margin: 0 6px;
+  opacity: 0.7;
+}
+
+
+.carousel-indicators .active {
+  background-color: #CC0000;
+  opacity: 1;
+  border: 2px solid #CC0000;
+}
+
+
+/* Seção de Destaque */
+.mm-destaque-frase {
+  padding: 30px 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 2px solid #f77423;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.mm-mini-titulo {
+  color: #CC0000;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+
+.mm-frase-principal {
+  color: #f77423;
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+
+.mm-sub-frase {
+  color: #333;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+
+.btn{
+  background-color: #CC0000;
+}
+/* Cards de Produtos */
+.produtos-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 120px;
+  max-width: 1120px;
+  margin: 40px auto;
+  padding: 30px;
+}
+
+
+.card-produto {
+  flex: 0 1 260px;
+  background: #fff3cd;
+  border: 2px solid #f77423;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(247, 116, 35, 0.10);
+  width: 260px;
+  padding: 24px 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.card-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border: 2px solid #f77423;
+}
+
+
+.card-titulo {
+  color: #f77423;
+  font-size: 22px;
+  margin: 8px 0 4px 0;
+  font-weight: bold;
+}
+
+
+.card-desc {
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+
+.card-preco {
+  color: #CC0000;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+
+.btn-comprar {
+  background-color: #f77423;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 24px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+
+.btn-comprar:hover {
+  background-color: #CC0000;
+}
+
+
+/* Estilos do Carrinho (Bootstrap Compatível) */
+.cart-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+
+.cart-icon .cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #CC0000;
+  color: white;
+  border-radius: 50%;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+
+.modal-content {
+  background-color: #fff3cd;
+  border: 2px solid #f77423;
+  border-radius: 16px;
+}
+
+
+.modal-header {
+  background-color: #f77423;
+  color: white;
+  border-bottom: 1px solid #CC0000;
+}
+
+
+.modal-title {
+  font-family: 'Zalando Sans Expanded';
+  font-weight: 700;
+  font-size: 24px;
+}
+
+
+.modal-body {
+  padding: 1.5rem;
+}
+
+
+.cart-item {
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f77423;
+  font-family: 'Zalando Sans Expanded';
+  font-size: 16px;
+}
+
+
+.cart-item span {
+  color: #333;
+  flex: 1;
+}
+
+
+.cart-item input.form-control {
+  width: 60px;
+  text-align: center;
+  border: 1px solid #f77423;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+
+.cart-item .btn-danger {
+  background-color: #CC0000;
+  border: none;
+  font-size: 15px;
+  padding: 3px 9px;
+}
+
+
+.cart-item .btn-danger:hover {
+  background-color: #a30000;
+}
+
+
+#cart-total {
+  color: #CC0000;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: left;
+}
+
+
+.payment-methods h6 {
+  color: #f77423;
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+
+.payment-methods ul {
+  padding: 0;
+  margin: 0;
+}
+
+
+.payment-methods li {
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+
+
+.payment-methods i {
+  color: #f77423;
+  margin-right: 8px;
+}
+
+
+.cart-empty {
+  color: #333;
+  font-size: 16px;
+  text-align: center;
+}
+
+
+/* Alerta de sucesso para finalização da compra */
+#cart-success {
+  background-color: #d4edda;
+  border: 1px solid #f77423;
+  color: #333;
+  font-family: 'Zalando Sans Expanded';
+  font-size: 1px;
+  margin-bottom: 10px;
+}
+
+
+/* Botão de finalizar compra */
+#finalize-purchase {
+  background-color: #f77423;
+  border: none;
+  font-family: 'Zalando Sans Expanded';
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+
+/* Hover do botão de finalizar compra */
+#finalize-purchase:hover {
+  background-color: #CC0000;
+}
+
+
+/* CSS do FOOTER */
+.mm-footer {
+    background-color: #f77423 !important; /* Seu Laranja */
+    font-family: 'Zalando Sans Expanded';
+    color: white;
+    width: 100%; /* Garante que o footer sempre ocupe toda a largura */
+}
+
+
+/* Títulos das colunas e destaque de Copyright */
+.mm-footer .text-warning {
+    color: #CC0000 !important; /* Seu Vermelho de Destaque */
+    font-weight: 700 !important;
+}
+
+
+/* Links (Início, Bolos, Contato) e Ícones */
+.mm-footer a {
+    color: #f8dc6db0 !important;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+
+/* Hover dos links e Ícones */
+.mm-footer a:hover {
+    color: white !important;
+}
+
+
+/* Hover dos Ícones de Redes Sociais */
+.mm-footer .list-inline-item a:hover {
+    color: #CC0000 !important;
+}
